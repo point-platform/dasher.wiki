@@ -17,23 +17,23 @@ Conversions that depend upon the value can not be relied upon unless you know 10
 
 Left column shows the input (serialised) type. Top row shows output (deserialised) types.
 
-| | Byte | SByte | Int16 | UInt16 | Int32 | UInt32 | Int64 | UInt64 | Single | Double | Decimal | Boolean | Char | String
-|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-|Byte||:waning_crescent_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:new_moon:|:new_moon:|:full_moon:|:new_moon:|:new_moon:|:new_moon:|
-|SByte|:waning_crescent_moon:||:full_moon:|:waning_crescent_moon:|:full_moon:|:waning_crescent_moon:|:full_moon:|:waning_crescent_moon:|:new_moon:|:new_moon:|:full_moon:|:new_moon:|:new_moon:|:new_moon:|
-|Int16|:waning_crescent_moon:|:waning_crescent_moon:||:waning_crescent_moon:|:full_moon:|:waning_crescent_moon:|:full_moon:|:waning_crescent_moon:|:new_moon:|:new_moon:|:full_moon:|:new_moon:|:new_moon:|:new_moon:|
-|UInt16|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:||:full_moon:|:full_moon:|:full_moon:|:full_moon:|:new_moon:|:new_moon:|:full_moon:|:new_moon:|:new_moon:|:new_moon:|
-|Int32|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:||:waning_crescent_moon:|:full_moon:|:waning_crescent_moon:|:new_moon:|:new_moon:|:full_moon:|:new_moon:|:new_moon:|:new_moon:|
-|UInt32|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:||:full_moon:|:full_moon:|:new_moon:|:new_moon:|:full_moon:|:new_moon:|:new_moon:|:new_moon:|
-|Int64|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:||:waning_crescent_moon:|:new_moon:|:new_moon:|:full_moon:|:new_moon:|:new_moon:|:new_moon:|
-|UInt64|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:||:new_moon:|:new_moon:|:full_moon:|:new_moon:|:new_moon:|:new_moon:|
-|Single|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:||:full_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|
-|Double|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:||:new_moon:|:new_moon:|:new_moon:|:new_moon:|
-|Decimal|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:||:new_moon:|:waning_crescent_moon:|:full_moon:|
-|Boolean|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:||:new_moon:|:new_moon:|
-|Char|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:waning_crescent_moon:|:new_moon:||:full_moon:|
-|String|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:waning_crescent_moon:|:new_moon:|:new_moon:||
-
+| | Byte | SByte | Int16 | UInt16 | Int32 | UInt32 | Int64 | UInt64 | Single | Double | Decimal | Boolean | Char | String | Empty
+|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|Byte||:waning_crescent_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:new_moon:|:new_moon:|:full_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|
+|SByte|:waning_crescent_moon:||:full_moon:|:waning_crescent_moon:|:full_moon:|:waning_crescent_moon:|:full_moon:|:waning_crescent_moon:|:new_moon:|:new_moon:|:full_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|
+|Int16|:waning_crescent_moon:|:waning_crescent_moon:||:waning_crescent_moon:|:full_moon:|:waning_crescent_moon:|:full_moon:|:waning_crescent_moon:|:new_moon:|:new_moon:|:full_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|
+|UInt16|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:||:full_moon:|:full_moon:|:full_moon:|:full_moon:|:new_moon:|:new_moon:|:full_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|
+|Int32|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:||:waning_crescent_moon:|:full_moon:|:waning_crescent_moon:|:new_moon:|:new_moon:|:full_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|
+|UInt32|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:||:full_moon:|:full_moon:|:new_moon:|:new_moon:|:full_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|
+|Int64|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:||:waning_crescent_moon:|:new_moon:|:new_moon:|:full_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|
+|UInt64|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:||:new_moon:|:new_moon:|:full_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|
+|Single|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:||:full_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|
+|Double|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:||:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|
+|Decimal|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:||:new_moon:|:waning_crescent_moon:|:full_moon:|:new_moon:|
+|Boolean|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:||:new_moon:|:new_moon:|:new_moon:|
+|Char|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:waning_crescent_moon:|:new_moon:||:full_moon:|:new_moon:|
+|String|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:waning_crescent_moon:|:new_moon:|:new_moon:||:waning_crescent_moon:|
+|Empty|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:||
 
 Some observations:
 
@@ -52,21 +52,23 @@ In general, Dasher takes a very conservative view on conversions, actively enabl
 
 For contrast, here are the results for the same conversions using .NET's `System.Convert.ChangeType(object, Type)` method.
 
-| | Byte | SByte | Int16 | UInt16 | Int32 | UInt32 | Int64 | UInt64 | Single | Double | Decimal | Boolean | Char | String
-|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-|Byte||:waning_crescent_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|
-|SByte|:waning_crescent_moon:||:full_moon:|:waning_crescent_moon:|:full_moon:|:waning_crescent_moon:|:full_moon:|:waning_crescent_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:waning_crescent_moon:|:full_moon:|
-|Int16|:waning_crescent_moon:|:waning_crescent_moon:||:waning_crescent_moon:|:full_moon:|:waning_crescent_moon:|:full_moon:|:waning_crescent_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:waning_crescent_moon:|:full_moon:|
-|UInt16|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:||:full_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|
-|Int32|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:||:waning_crescent_moon:|:full_moon:|:waning_crescent_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:waning_crescent_moon:|:full_moon:|
-|UInt32|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:||:full_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:waning_crescent_moon:|:full_moon:|
-|Int64|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:||:waning_crescent_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:waning_crescent_moon:|:full_moon:|
-|UInt64|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:||:full_moon:|:full_moon:|:full_moon:|:full_moon:|:waning_crescent_moon:|:full_moon:|
-|Single|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:||:full_moon:|:waning_crescent_moon:|:full_moon:|:new_moon:|:full_moon:|
-|Double|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:full_moon:||:waning_crescent_moon:|:full_moon:|:new_moon:|:full_moon:|
-|Decimal|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:full_moon:|:full_moon:||:full_moon:|:new_moon:|:full_moon:|
-|Boolean|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:||:new_moon:|:full_moon:|
-|Char|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:||:full_moon:|
-|String|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:new_moon:||
+| | Byte | SByte | Int16 | UInt16 | Int32 | UInt32 | Int64 | UInt64 | Single | Double | Decimal | Boolean | Char | String | Empty
+|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|Byte||:waning_crescent_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:new_moon:|
+|SByte|:waning_crescent_moon:||:full_moon:|:waning_crescent_moon:|:full_moon:|:waning_crescent_moon:|:full_moon:|:waning_crescent_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:waning_crescent_moon:|:full_moon:|:new_moon:|
+|Int16|:waning_crescent_moon:|:waning_crescent_moon:||:waning_crescent_moon:|:full_moon:|:waning_crescent_moon:|:full_moon:|:waning_crescent_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:waning_crescent_moon:|:full_moon:|:new_moon:|
+|UInt16|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:||:full_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:new_moon:|
+|Int32|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:||:waning_crescent_moon:|:full_moon:|:waning_crescent_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:waning_crescent_moon:|:full_moon:|:new_moon:|
+|UInt32|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:||:full_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:waning_crescent_moon:|:full_moon:|:new_moon:|
+|Int64|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:||:waning_crescent_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:waning_crescent_moon:|:full_moon:|:new_moon:|
+|UInt64|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:||:full_moon:|:full_moon:|:full_moon:|:full_moon:|:waning_crescent_moon:|:full_moon:|:new_moon:|
+|Single|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:||:full_moon:|:waning_crescent_moon:|:full_moon:|:new_moon:|:full_moon:|:new_moon:|
+|Double|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:full_moon:||:waning_crescent_moon:|:full_moon:|:new_moon:|:full_moon:|:new_moon:|
+|Decimal|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:full_moon:|:full_moon:||:full_moon:|:new_moon:|:full_moon:|:new_moon:|
+|Boolean|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:||:new_moon:|:full_moon:|:new_moon:|
+|Char|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:full_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:||:full_moon:|:new_moon:|
+|String|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:waning_crescent_moon:|:new_moon:||:waning_crescent_moon:|
+|Empty|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:new_moon:|:full_moon:||
+
 
 These built-in conversions introduce policy, conventions and occasional loss of precision. Dasher may extend its conversion capabilities in future. Use the issue tracker for discussion.
